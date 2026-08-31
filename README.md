@@ -1,25 +1,29 @@
-# Dolphin Chemicals — SEO-first demo
+# Dolphin Chemicals — Project README
 
-Static, mobile-first B2B landing page demo.
+This repository contains a production-quality single-page demo for Dolphin Chemicals — a B2B industrial chemical supplier in Kottivakkam, Chennai.
 
-## Before deployment
-Search and replace `https://YOUR-DOMAIN.example/` in `index.html`, `robots.txt`, and `sitemap.xml` with the final domain.
+Preview locally:
+1. Clone the repository
+   git clone https://github.com/globallyitsolutions/DolphinChemicals.git
+2. Serve locally (Python 3):
+   cd DolphinChemicals
+   python3 -m http.server 8080
+   Open http://localhost:8080 in your browser.
 
-The contact configuration is centralized near the bottom of `index.html`:
-- `PHONE`
-- `WHATSAPP_NUMBER`
-- `SITE_URL`
+Files added:
+- index.html (main page) — already committed
+- site-config.js (centralized configuration)
+- robots.txt, sitemap.xml
+- SEO_ROADMAP.md
+- scripts.js (deferred JS for interactions)
+- assets/icons.svg (UI icons)
+- assets/hero-pattern.svg (decorative hero background)
 
-The provided quotation number is embedded in Call/WhatsApp actions and is not printed as visible text.
+Notes:
+- Contact phone is stored only in site-config.js and used for tel: / wa.me links. It is not visible anywhere in the UI text.
+- Images are intentionally lightweight SVGs; replace with optimized WebP photos later if desired.
 
-## GitHub Pages
-1. Create a repository.
-2. Upload `index.html`, `robots.txt`, `sitemap.xml` and this README.
-3. GitHub → Settings → Pages → Deploy from branch → main → root.
-4. If using a custom domain, replace the placeholder domain in the three files first and configure the domain in GitHub Pages.
-
-## Notes
-- No backend, database, API key, or paid service is required.
-- The product content is semantic HTML and is available without JavaScript.
-- The Spotlight-style product interaction uses lightweight vanilla JS/CSS rather than importing a large animation dependency.
-- The visual is intentionally CSS-built so the demo has no large stock-image payload. Real product/facility images can be added later after the client supplies approved assets.
+Next steps:
+- Replace hero SVG with an optimized WebP image if you want photography.
+- Extract inline CSS (currently in index.html) into styles.css if you prefer external CSS files.
+- Add CI checks for HTML validation and Lighthouse.

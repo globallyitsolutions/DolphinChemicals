@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+# Sitemap - update the domain if you deploy to a different hostname
 Sitemap: https://dolphinchemicals.in/sitemap.xml
